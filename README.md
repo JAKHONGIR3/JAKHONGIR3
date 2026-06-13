@@ -1,16 +1,62 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+  <img src="https://avatars.githubusercontent.com/jakhongirkupalov" width="150px" style="border-radius: 50%;">
+  
+  ## Hey 👋, I'm Jakhongir Kupalov!
+  ### AI Engineering | Python | ML | MS SQL Server
+  
+  
+  <img src="https://komarev.com/ghpvc/?username=JAKHONGIR3&label=Profile%20views&color=0e75b6&style=flat" />
+  
+  <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+</div>
 
-<!--
-**JAKHONGIR3/JAKHONGIR3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Potential17/Potential17/master/user%20(2).gif" width="400">
+</p>
 
-Here are some ideas to get you started:
+<div align="center">
+  
+### 💻 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![MS SQL](https://img.shields.io/badge/-MS%20SQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+
+
+</div>
+
+## 🚀 About Me
+
+- 🔭 Currently working on **Machine Learning Development**
+- 🌱 Learning **AI and Cloud Technologies**
+- 👯 Looking to collaborate on **Open Source Projects**
+- 💬 Ask me about **Python, MS SQL, ML**
+- 📫 Reach me: **@jakhongir_kupalov** (Telegram)
+
+
+## 📫 Connect with Me
+
+<div align="center">
+  
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/jakhongir_kupalov)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jakhongir-kupalov)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jahongir_kupalov)
+
+</div>
+
+<div align="center">
+  <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+  
+  ### ⭐️ From [Jakhongir](https://github.com/JAKHONGIR3)
+
+
+## 📊 Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JAKHONGIR3/JAKHONGIR3/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JAKHONGIR3/JAKHONGIR3/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/JAKHONGIR3/JAKHONGIR3/output/github-contribution-grid-snake.svg">
+</picture>
+</div>
